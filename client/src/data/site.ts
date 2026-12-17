@@ -14,9 +14,9 @@ export const profile = {
   photo: `${baseUrl}/images/portrait.jpg`,
   kicker: "New York City · LLM systems",
   summary:
-    "I build production LLM systems: serving, evaluation, and the software around them.",
+    "I build and run LLM systems in production.",
   focus:
-    "Phishing detection at AegisAI: LoRA serving, the analyst labeling loop, and multi-tenant infrastructure. MS in Computer Science, NYU.",
+    "Phishing detection at AegisAI: model serving, labeling tools, and the platform behind them.",
 };
 
 export const navLinks = [
@@ -30,12 +30,12 @@ export const navLinks = [
 export const stats = [
   {
     value: "4–5M",
-    label: "Emails scored each weekday",
+    label: "Emails scored every weekday",
     detail: "LLM serving at AegisAI",
   },
   {
     value: "80%",
-    label: "Inference cost reduction",
+    label: "Lower inference cost",
     detail: "Self-hosted LLMs at MARV Capital",
   },
   {
@@ -55,45 +55,45 @@ export const experiences: {
   highlights: string[];
 }[] = [
   {
-    title: "AI Engineer - Founding Team",
+    title: "AI Engineer, Founding Team",
     company: "AegisAI Security",
-    period: "Sept 2025 — Present",
+    period: "Sept 2025 to Present",
     location: "New York City",
     description:
-      "Production LLM serving and detection for phishing, from the model to the multi-tenant platform.",
+      "LLM serving and phishing detection, from the model to the platform.",
     highlights: [
-      "Diagnosed a production LoRA model that mixed spam with promotional mail, then full fine-tuned BERT to fix it, comparing runs in Weights & Biases and inspecting outputs in LangSmith",
-      "Built Lookout in TypeScript, React, and Firestore so 8 analysts can label production data into evaluation sets and retraining data, with authentication, authorization, and deep links",
-      "Deployed the LoRA-tuned LLM on vLLM with tensor parallelism and continuous batching, scoring 4–5M emails each weekday (~170/s peak) at 0.4s median latency (4s p95, 7s p99), contributing to about a 10% increase in ARR",
-      "Built a Pinecone retrieval layer that compares senders with known-legitimate ones, giving the model context and cutting false positives against the labeled evaluation sets",
-      "Ran it as a multi-tenant platform for ~60 tenants on Terraform-provisioned GCP, with REST and gRPC APIs, Sentry, and ClickHouse cost tracking, and resolved per-tenant production incidents",
+      "Fixed a LoRA model that confused spam with promotional mail by fully fine-tuning BERT, tracked in Weights & Biases and LangSmith",
+      "Built Lookout, a labeling tool in TypeScript, React, and Firestore. 8 analysts use it to create evaluation and retraining data",
+      "Deployed the LoRA-tuned LLM on vLLM with tensor parallelism and continuous batching. It scores 4–5M emails each weekday at 0.4s median latency and contributed to about a 10% increase in ARR",
+      "Built a Pinecone retrieval layer that compares senders with known-legitimate ones, which cut false positives",
+      "Ran a multi-tenant platform for about 60 tenants on GCP, with Terraform, REST and gRPC APIs, Sentry, and ClickHouse cost tracking, and resolved production incidents",
     ],
   },
   {
-    title: "Machine Learning Intern — LLM Infrastructure",
+    title: "Machine Learning Intern, LLM Infrastructure",
     company: "MARV Capital",
     logo: `${baseUrl}/images/marv.jpeg`,
-    period: "Jan 2025 — Sept 2025",
+    period: "Jan 2025 to Sept 2025",
     location: "New York City",
     description:
-      "Multi-backend LLM infrastructure, token-level cost accounting, and an evaluation harness for choosing models.",
+      "LLM infrastructure, cost tracking, and model evaluation.",
     highlights: [
-      "Built an evaluation harness that benchmarks open-weight models on QA, summarization, and code generation, using MLflow sweeps and LangSmith tracing to guide prompt tuning and model selection",
+      "Built an evaluation harness that benchmarks open-weight models on QA, summarization, and code generation",
       "Cut inference cost by 80% by self-hosting open-weight LLMs on AWS, and raised throughput 40% with caching and context-window optimization",
-      "Built multi-backend LLM infrastructure in Python and FastAPI with dynamic routing and token-level cost accounting",
+      "Built LLM infrastructure in Python and FastAPI with dynamic routing and cost tracking for every token",
     ],
   },
   {
     title: "Data Scientist",
     company: "ZS Associates",
     logo: `${baseUrl}/images/zs.png`,
-    period: "Feb 2022 — Aug 2023",
+    period: "Feb 2022 to Aug 2023",
     location: "Bangalore",
     description:
-      "Distributed claims pipelines and production models for Fortune 50 pharmaceutical clients.",
+      "Claims pipelines and production models for Fortune 50 pharma clients.",
     highlights: [
-      "Productionized TensorFlow models in Dataiku and automated retraining with Airflow and Hadoop across six client portfolios",
-      "Built PySpark pipelines over 5M+ medical claims, uncovering $4M+ in cost savings, and ran statistical simulations in R that raised marketing ROI by 15%",
+      "Put TensorFlow models into production in Dataiku and automated retraining with Airflow and Hadoop for six client portfolios",
+      "Built PySpark pipelines over 5M+ medical claims that found $4M+ in savings, and ran R simulations that raised marketing ROI by 15%",
     ],
   },
 ];
@@ -112,15 +112,15 @@ export const projects: {
   {
     title: "LLM Training & Inference Optimization",
     description:
-      "Transformer NanoGPT in PyTorch on an HPC cluster. Multi-GPU parallelism cut training time by 57%. Compression and quantization on a domain-specific corpus cut inference latency and cost by 35%.",
+      "Trained NanoGPT in PyTorch on an HPC cluster. Multi-GPU parallelism cut training time by 57%. Compression and quantization cut inference latency and cost by 35%.",
     technologies: ["PyTorch", "CUDA", "Quantization"],
     links: [],
   },
   {
     title: "WIRIN",
     description:
-      "Real-time audio classifiers for siren detection at the Indian Institute of Science. Detection improved by 70%. FASTGRNN compression cut model size by 60% and compute by 92%.",
-    technologies: ["TensorFlow", "Librosa", "FASTGRNN"],
+      "Real-time siren detection from audio at the Indian Institute of Science. Detection improved by 70%. FastGRNN compression cut model size by 60% and compute by 92%.",
+    technologies: ["TensorFlow", "Librosa", "FastGRNN"],
     links: [
       {
         href: "https://github.com/rawatraghav/AcousticDL-EmergencySounds",
@@ -131,7 +131,7 @@ export const projects: {
   {
     title: "3D Brain MRI Segmentation",
     description:
-      "Transfer learning on a 3D U-Net accelerated volumetric segmentation by 45%. TensorFlow Profiler found the GPU bottlenecks in the training pipeline.",
+      "Transfer learning on a 3D U-Net sped up segmentation by 45%. TensorFlow Profiler found the GPU bottlenecks.",
     technologies: ["TensorFlow", "3D U-Net", "Transfer Learning"],
     links: [
       {

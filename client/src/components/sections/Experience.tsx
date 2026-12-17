@@ -6,9 +6,9 @@ export default function Experience() {
     <section id="experience" className="scroll-mt-16 border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <SectionIntro
-          index="02 — Experience"
-          title="Where the work happened."
-          lede="A security startup, an investment firm, and a pharma consultancy. The through-line is models that have to run in production."
+          index="02 · Experience"
+          title="Where I've worked."
+          lede="A security startup, an investment firm, and a pharma consultancy. The common thread is models in production."
         />
 
         <ol className="border-t border-border">

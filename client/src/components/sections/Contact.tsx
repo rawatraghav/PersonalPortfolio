@@ -15,14 +15,14 @@ export default function Contact() {
     <section id="contact" className="scroll-mt-16 border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-primary">
-          05 — Contact
+          05 · Contact
         </p>
         <h2 className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] tracking-tight md:text-6xl">
-          If you are building something difficult, I would like to hear about it.
+          Let's talk.
         </h2>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-          New roles, research collaborations, and questions are all welcome.
-          The fastest reply is email.
+          Open to new roles, research collaborations, and questions. Email is
+          the fastest way to reach me.
         </p>
 
         <ul className="mt-12 divide-y divide-border border-y border-border">

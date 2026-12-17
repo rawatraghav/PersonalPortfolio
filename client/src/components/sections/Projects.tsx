@@ -7,9 +7,9 @@ export default function Projects() {
     <section id="projects" className="scroll-mt-16 border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <SectionIntro
-          index="03 — Projects"
+          index="03 · Projects"
           title="Selected work."
-          lede="Training systems, on-device audio, and 3D medical imaging, plus the papers that came out of the research."
+          lede="Model training, audio, and medical imaging, plus the papers from that research."
         />
 
         <div className="border-t border-border">

@@ -33,7 +33,7 @@ const skillCategories: {
   skills: { name: string; icon?: IconType }[];
 }[] = [
   {
-    title: "Languages",
+    title: "Languages and Frameworks",
     skills: [
       { name: "Python", icon: SiPython },
       { name: "PyTorch", icon: SiPytorch },
@@ -61,7 +61,7 @@ const skillCategories: {
     ],
   },
   {
-    title: "Data / Infra",
+    title: "Data and Infra",
     skills: [
       { name: "GCP", icon: SiGooglecloud },
       { name: "AWS", icon: SiAmazon },
@@ -78,7 +78,7 @@ const skillCategories: {
     ],
   },
   {
-    title: "Full-Stack",
+    title: "Full Stack",
     skills: [
       { name: "React", icon: SiReact },
       { name: "Node.js", icon: SiNodedotjs },
@@ -96,9 +96,9 @@ export default function Skills() {
     <section id="skills" className="scroll-mt-16 border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <SectionIntro
-          index="04 — Skills"
+          index="04 · Skills"
           title="Tools I use in production."
-          lede="Serving, routing, and evaluating models. Distributed systems when the data is too big for one machine."
+          lede="What I use to serve and evaluate models, and to handle data too big for one machine."
         />
         <div className="border-t border-border">
           {skillCategories.map((category) => (

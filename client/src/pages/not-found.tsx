@@ -9,7 +9,7 @@ export default function NotFound() {
         </p>
         <h1 className="mt-3 font-serif text-5xl tracking-tight">Page not found</h1>
         <p className="mt-4 text-muted-foreground">
-          That address is not part of this site.
+          That page doesn't exist.
         </p>
         <Link
           href="/"
